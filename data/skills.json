@@ -191,6 +191,14 @@
           "detail": "支持 RSS 和网页抓取。",
           "stars": "",
           "isNew": false
+        },
+        {
+          "name": "ebay-data",
+          "source": "community",
+          "description": "查询 eBay 已售、在售商品及详情",
+          "install": "hermes skills install ecom-crawl/soldfetch-agent-skills/skills/ebay-data",
+          "repo": "https://github.com/ecom-crawl/soldfetch-agent-skills/tree/main/skills/ebay-data",
+          "detail": "通过 SoldFetch REST 或 MCP 查询 eBay 公开的已售和在售商品，用于转售比价与商品研究。需要 SoldFetch API 密钥。返回展示价格，并说明接受报价和成交日期的不确定性。与 eBay 无关联。"
         }
       ]
     },
